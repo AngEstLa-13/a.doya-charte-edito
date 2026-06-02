@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>a.doya - Charte Éditoriale</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --terre: #C17B4E;
+    --vert: #4A6741;
+    --creme: #F5EFE6;
+    --sable: #E8D5BB;
+    --nuit: #1C2B1E;
+    --texte: #2D2D2D;
+    --doux: #8A7B6E;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--creme);
+    color: var(--texte);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  /* HEADER */
+  .header {
+    background: var(--nuit);
+    color: var(--creme);
+    padding: 60px 80px 50px;
+    position: relative;
+  }
+
+  .tag {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--terre);
+    margin-bottom: 16px;
+  }
+
+  .header h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: 52px;
+    font-weight: 400;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  .header h1 em {
+    font-style: italic;
+    color: var(--sable);
+  }
+
+  .header .soul {
+    font-size: 15px;
+    color: rgba(245,239,230,0.6);
+    max-width: 480px;
+    margin-top: 20px;
+    font-style: italic;
+  }
+
+  .header .meta {
+    margin-top: 30px;
+    display: flex;
+    gap: 40px;
+  }
+
+  .header .meta span {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: rgba(245,239,230,0.4);
+    text-transform: uppercase;
+  }
+
+  .header .meta strong {
+    display: block;
+    font-size: 14px;
+    color: var(--creme);
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-top: 2px;
+  }
+
+  /* MAIN GRID */
+  .main {
+    padding: 60px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--sable);
+  }
+
+  .block {
+    background: var(--creme);
+    padding: 40px;
+  }
+
+  .block.full {
+    grid-column: 1 / -1;
+  }
+
+  .block.dark {
+    background: var(--nuit);
+    color: var(--creme);
+  }
+
+  .block.terre {
+    background: var(--terre);
+    color: var(--creme);
+  }
+
+  .block.vert {
+    background: var(--vert);
+    color: var(--creme);
+  }
+
+  .block-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--terre);
+    margin-bottom: 20px;
+  }
+
+  .block.dark .block-label,
+  .block.terre .block-label,
+  .block.vert .block-label {
+    color: rgba(245,239,230,0.5);
+  }
+
+  .block h2 {
+    font-family: 'Sora', sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+
+  .block p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--doux);
+  }
+
+  .block.dark p,
+  .block.terre p,
+  .block.vert p {
+    color: rgba(245,239,230,0.7);
+  }
+
+  /* PILIERS */
+  .piliers {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: var(--sable);
+    grid-column: 1 / -1;
+  }
+
+  .pilier {
+    padding: 36px 28px;
+    background: var(--creme);
+  }
+
+  .pilier:nth-child(1) { background: var(--nuit); color: var(--creme); }
+  .pilier:nth-child(2) { background: #2A3F2C; color: var(--creme); }
+  .pilier:nth-child(3) { background: #3D2E20; color: var(--creme); }
+  .pilier:nth-child(4) { background: #4A3D35; color: var(--creme); }
+
+  .pilier-num {
+    font-family: 'Sora', sans-serif;
+    font-size: 42px;
+    font-style: italic;
+    opacity: 0.15;
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+
+  .pilier-code {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin-bottom: 8px;
+  }
+
+  .pilier h3 {
+    font-family: 'Sora', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+
+  .pilier p {
+    font-size: 12px;
+    opacity: 0.65;
+    line-height: 1.7;
+  }
+
+  .pilier .funnel {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    opacity: 0.6;
+  }
+
+  /* RÈGLES */
+  .regles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .regle {
+    border-left: 2px solid var(--terre);
+    padding-left: 16px;
+  }
+
+  .regle h4 {
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--terre);
+    margin-bottom: 6px;
+  }
+
+  .regle p {
+    font-size: 13px;
+    color: var(--doux);
+    line-height: 1.6;
+  }
+
+  /* PHASES */
+  .phases {
+    display: flex;
+    gap: 0;
+    grid-column: 1 / -1;
+  }
+
+  .phase {
+    flex: 1;
+    padding: 36px 32px;
+    position: relative;
+  }
+
+  .phase:nth-child(1) { background: #E8D5BB; }
+  .phase:nth-child(2) { background: #D4C4A8; }
+  .phase:nth-child(3) { background: var(--nuit); color: var(--creme); }
+
+  .phase-num {
+    font-family: 'Sora', sans-serif;
+    font-size: 60px;
+    font-style: italic;
+    opacity: 0.12;
+    line-height: 1;
+    position: absolute;
+    top: 20px; right: 24px;
+  }
+
+  .phase h3 {
+    font-family: 'Sora', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .phase .period {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--terre);
+    margin-bottom: 14px;
+  }
+
+  .phase:nth-child(3) .period { color: var(--sable); }
+
+  .phase p {
+    font-size: 13px;
+    color: var(--doux);
+    line-height: 1.7;
+  }
+
+  .phase:nth-child(3) p { color: rgba(245,239,230,0.6); }
+
+  /* NON LISTE */
+  .non-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .non-list li {
+    font-size: 13px;
+    color: rgba(245,239,230,0.7);
+    padding-left: 20px;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .non-list li::before {
+    content: '×';
+    position: absolute;
+    left: 0;
+    color: var(--terre);
+    font-size: 14px;
+  }
+
+  /* HASHTAGS */
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .tag-pill {
+    background: rgba(193,123,78,0.12);
+    color: var(--terre);
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(193,123,78,0.2);
+  }
+
+  /* FOOTER */
+  .footer {
+    background: var(--nuit);
+    color: rgba(245,239,230,0.3);
+    padding: 24px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .footer strong {
+    color: var(--creme);
+    font-weight: 400;
+  }
+
+  @media print {
+    body { font-size: 12px; }
+    .header { padding: 40px; }
+    .main { padding: 20px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="tag">Charte éditoriale — 2026</div>
+  <h1>a.<em>doya</em></h1>
+  <p class="soul">Un compte de parcours identitaire. Pas un compte de souffrance.<br>Le mouvement, la quête, la reconstruction.</p>
+  <div class="meta">
+    <div>
+      <span>Plateforme</span>
+      <strong>Instagram</strong>
+    </div>
+    <div>
+      <span>Langue</span>
+      <strong>FR prioritaire / ES naturel</strong>
+    </div>
+    <div>
+      <span>Fréquence</span>
+      <strong>2-3 reels / semaine max</strong>
+    </div>
+    <div>
+      <span>Phase actuelle</span>
+      <strong>Phase 1 - Voyage & Paysages</strong>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- POSITIONNEMENT -->
+  <div class="block dark">
+    <div class="block-label">Positionnement</div>
+    <h2>Témoin,<br>pas experte</h2>
+    <p>Compte de parcours identitaire universel. Point d'entrée : l'adoption internationale. Cible : toute personne dont l'identité s'est construite en morceaux — adoptés, enfants de cultures multiples, personnes métisses, élevées hors de leur culture d'origine.</p>
+    <p style="margin-top:14px; font-style:italic; font-size:13px;">Ce qui différencie : une vraie histoire, un vrai nom, une continuité depuis 2014.</p>
+  </div>
+
+  <!-- TON -->
+  <div class="block">
+    <div class="block-label">Ton & Voix</div>
+    <h2>Authentique,<br>jamais larmoyant</h2>
+    <div class="regles-grid" style="grid-template-columns:1fr 1fr; gap:16px; margin-top:8px;">
+      <div class="regle">
+        <h4>Direction</h4>
+        <p>Toujours vers l'avant. L'émotion au service du chemin, pas de la souffrance.</p>
+      </div>
+      <div class="regle">
+        <h4>Posture</h4>
+        <p>Bienveillant mais pas naïf. Direct sans être brutal.</p>
+      </div>
+      <div class="regle">
+        <h4>Signature</h4>
+        <p>"Pas utile, juste vrai" - une phrase par post qui ne sert à rien sauf à être vraie.</p>
+      </div>
+      <div class="regle">
+        <h4>Langue</h4>
+        <p>FR prioritaire. Espagnol naturel en Colombie. Jamais de mélange dans un post.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4 PILIERS -->
+  <div class="piliers">
+    <div class="pilier">
+      <div class="pilier-num">1</div>
+      <div class="pilier-code">P1</div>
+      <h3>L'identité en morceaux</h3>
+      <p>Parle à ceux qui se reconnaissent sans forcément connaître mon histoire. Accroches universelles.</p>
+      <span class="funnel">TOFU</span>
+    </div>
+    <div class="pilier">
+      <div class="pilier-num">2</div>
+      <div class="pilier-code">P2</div>
+      <h3>Le roadtrip en temps réel</h3>
+      <p>La Colombie comme terrain d'origine, pas comme destination touristique. Les lieux, les rencontres, la nature.</p>
+      <span class="funnel">TOFU / MOFU</span>
+    </div>
+    <div class="pilier">
+      <div class="pilier-num">3</div>
+      <div class="pilier-code">P3</div>
+      <h3>Le parcours intérieur</h3>
+      <p>Ce qui se passe quand on cherche ses racines. Les prises de conscience. L'émotion sans la dramatiser.</p>
+      <span class="funnel">MOFU</span>
+    </div>
+    <div class="pilier">
+      <div class="pilier-num">4</div>
+      <div class="pilier-code">P4</div>
+      <h3>La reconstruction</h3>
+      <p>Le présent et ce qu'on construit. Les petites victoires. La vision du centre de retour aux origines.</p>
+      <span class="funnel">MOFU / BOFU</span>
+    </div>
+  </div>
+
+  <!-- IDENTITÉ VISUELLE -->
+  <div class="block">
+    <div class="block-label">Identité Visuelle</div>
+    <h2>Le traitement,<br>pas le template</h2>
+    <div class="regles-grid" style="grid-template-columns:1fr; gap:12px; margin-top:8px;">
+      <div class="regle">
+        <h4>Philosophie</h4>
+        <p>Le vrai avant le beau. L'authentique prime sur le parfait.</p>
+      </div>
+      <div class="regle">
+        <h4>Fil conducteur</h4>
+        <p>La nature, la végétation, la lumière naturelle. Pas de flash, pas d'artificiel.</p>
+      </div>
+      <div class="regle">
+        <h4>Visage</h4>
+        <p>Pas obligatoire. Silhouettes de dos ou de profil. La présence sans l'exposition. Révélation progressive.</p>
+      </div>
+      <div class="regle">
+        <h4>Texte sur visuels</h4>
+        <p>Peu ou pas. Ce sont les captions qui portent le sens.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CE QU'ON NE FAIT PAS -->
+  <div class="block dark">
+    <div class="block-label">Hors-sujet — Ce qu'on ne fait pas</div>
+    <h2>Les lignes<br>rouges</h2>
+    <ul class="non-list" style="margin-top:16px;">
+      <li>Contenu business ou coaching</li>
+      <li>Lamentation comme essence</li>
+      <li>Perfection esthétique forcée</li>
+      <li>Vente ou promotion directe</li>
+      <li>Contenu non ancré dans le vécu</li>
+      <li>Tout expliquer trop tôt</li>
+    </ul>
+  </div>
+
+  <!-- PHASES -->
+  <div class="phases">
+    <div class="phase">
+      <div class="phase-num">1</div>
+      <div class="period">Juin - Juillet 2026</div>
+      <h3>Voyage & Paysages</h3>
+      <p>La Colombie sans tout expliquer. Laisser la curiosité s'installer. Paysages, roadtrip, vie nomade.</p>
+    </div>
+    <div class="phase">
+      <div class="phase-num">2</div>
+      <div class="period">Juillet - Août 2026</div>
+      <h3>Parcours Identitaire</h3>
+      <p>Premières histoires personnelles. Le nom a.doya expliqué progressivement. L'adoption comme point d'entrée.</p>
+    </div>
+    <div class="phase">
+      <div class="phase-num">3</div>
+      <div class="period">À partir d'Août 2026</div>
+      <h3>La Communauté</h3>
+      <p>Inviter les autres à partager leur parcours. Stories questions, DM, interactions. La voix collective.</p>
+    </div>
+  </div>
+
+  <!-- HASHTAGS -->
+  <div class="block full">
+    <div class="block-label">Hashtags</div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin-top:8px;">
+      <div>
+        <h4 style="font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--terre); margin-bottom:12px;">Identitaire</h4>
+        <div class="tags">
+          <span class="tag-pill">#identité</span>
+          <span class="tag-pill">#racines</span>
+          <span class="tag-pill">#adoption</span>
+          <span class="tag-pill">#adoptée</span>
+          <span class="tag-pill">#parcours</span>
+          <span class="tag-pill">#entredeux</span>
+          <span class="tag-pill">#identitéfragmentée</span>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--terre); margin-bottom:12px;">Voyage & Colombie</h4>
+        <div class="tags">
+          <span class="tag-pill">#colombie</span>
+          <span class="tag-pill">#medellin</span>
+          <span class="tag-pill">#nomadedigitale</span>
+          <span class="tag-pill">#roadtrip</span>
+          <span class="tag-pill">#voyageuse</span>
+          <span class="tag-pill">#ameriquedusud</span>
+          <span class="tag-pill">#retourauorigines</span>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--terre); margin-bottom:12px;">Communauté</h4>
+        <div class="tags">
+          <span class="tag-pill">#créatrice</span>
+          <span class="tag-pill">#contenuauthentique</span>
+          <span class="tag-pill">#viereelle</span>
+        </div>
+        <p style="font-size:12px; color:var(--doux); margin-top:14px;">Zone cible : 50k à 500k publications par hashtag. À tester et affiner au fil des posts.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <span>a.doya - Charte éditoriale 2026</span>
+  <span>Mise à jour : <strong>Juin 2026</strong></span>
+</div>
+
+</body>
+</html>
